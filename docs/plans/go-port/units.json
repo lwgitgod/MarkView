@@ -1,0 +1,3474 @@
+{
+ "schema": 1,
+ "reference": "70f9f3be",
+ "statusValues": [
+  "todo",
+  "tests",
+  "in_progress",
+  "review",
+  "blocked",
+  "done"
+ ],
+ "note": "needs: units that must be merged first. contracts: only the interface frozen by CTR-01 is needed. swiftLines: Swift lines to replace, from ownership.csv, without tests.",
+ "units": [
+  {
+   "id": "TST-01",
+   "title": "Toolchain gates and CI base",
+   "milestone": "A",
+   "needs": [],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/10-tests-ci-release.md",
+   "wave": 1,
+   "otherSourceLines": 711,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "TST-02",
+   "title": "Test kit and fakes",
+   "milestone": "A",
+   "needs": [
+    "TST-01"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/10-tests-ci-release.md",
+   "wave": 2,
+   "otherSourceLines": 1856,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "TST-03",
+   "title": "Parity ledger and anti-cheating tools",
+   "milestone": "A",
+   "needs": [
+    "TST-02"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/10-tests-ci-release.md",
+   "wave": 3,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "TST-04",
+   "title": "Golden oracle (Swift answers from a GitHub Mac runner)",
+   "milestone": "A",
+   "needs": [
+    "TST-01"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/10-tests-ci-release.md",
+   "wave": 2,
+   "otherSourceLines": 2888,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "TST-05",
+   "title": "Page tests",
+   "milestone": "A",
+   "needs": [
+    "BRG-02"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "REUSE",
+   "difficulty": "M",
+   "spec": "slices/10-tests-ci-release.md",
+   "wave": 9,
+   "otherSourceLines": 7728,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "TST-06",
+   "title": "App tests through WebView2",
+   "milestone": "A",
+   "needs": [
+    "TST-05",
+    "SPK-1"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/10-tests-ci-release.md",
+   "wave": 10,
+   "otherSourceLines": 4026,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "TST-07",
+   "title": "Architecture lint",
+   "milestone": "A",
+   "needs": [
+    "TST-01"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/10-tests-ci-release.md",
+   "wave": 2,
+   "otherSourceLines": 3163,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "TST-08",
+   "title": "Windows installer, signing, updater",
+   "milestone": "A",
+   "needs": [
+    "SHELL-06"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/10-tests-ci-release.md",
+   "wave": 10,
+   "otherSourceLines": 398,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "TST-09",
+   "title": "Live, relay, export and recording suites",
+   "milestone": "C",
+   "needs": [
+    "TST-02",
+    "AI-08",
+    "QA-11",
+    "CKP-03"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/10-tests-ci-release.md",
+   "wave": 10,
+   "otherSourceLines": 4193,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "TST-10",
+   "title": "macOS and Linux packages",
+   "milestone": "D",
+   "needs": [
+    "TST-08"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "DEFER",
+   "difficulty": "M",
+   "spec": "slices/10-tests-ci-release.md",
+   "wave": 11,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SPK-1",
+   "title": "Spike: skeleton window, page origin, focus, payload speed",
+   "milestone": "A",
+   "needs": [
+    "TST-01"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "PLAN.md",
+   "wave": 2,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SPK-2",
+   "title": "Spike: second WebView2 in the window, overlay, CDP, off-screen",
+   "milestone": "A",
+   "needs": [
+    "SPK-1"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "PLAN.md",
+   "wave": 3,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SPK-3",
+   "title": "Spike: ConPTY, Job Objects, five assistant CLIs",
+   "milestone": "A",
+   "needs": [
+    "TST-01"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "PLAN.md",
+   "wave": 2,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SPK-4",
+   "title": "Spike: H.264 video without cgo",
+   "milestone": "A",
+   "needs": [
+    "TST-01"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "PLAN.md",
+   "wave": 2,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SPK-5",
+   "title": "Spike: saves under OneDrive and antivirus",
+   "milestone": "A",
+   "needs": [
+    "TST-01"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "PLAN.md",
+   "wave": 2,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CTR-01",
+   "title": "Contract freeze: compiling stubs of every section 4, generated TypeScript types",
+   "milestone": "A",
+   "needs": [
+    "TST-02",
+    "SPK-1",
+    "SPK-2",
+    "SPK-3"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "PLAN.md",
+   "wave": 4,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-01",
+   "title": "Processes",
+   "milestone": "A",
+   "needs": [
+    "SPK-3",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 999,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/01-core-infrastructure.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-02",
+   "title": "Files and Swift-compatible JSON",
+   "milestone": "A",
+   "needs": [
+    "TST-03",
+    "SPK-5"
+   ],
+   "contracts": [],
+   "swiftLines": 1274,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/01-core-infrastructure.md",
+   "wave": 4,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-03",
+   "title": "Settings, log, scheduling",
+   "milestone": "A",
+   "needs": [
+    "CORE-02",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 837,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/01-core-infrastructure.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-04",
+   "title": "Local pipes, watcher, open requests",
+   "milestone": "A",
+   "needs": [
+    "CORE-02",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 338,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/01-core-infrastructure.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-05",
+   "title": "Workspace files",
+   "milestone": "A",
+   "needs": [
+    "CORE-03"
+   ],
+   "contracts": [],
+   "swiftLines": 1309,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/01-core-infrastructure.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-06",
+   "title": "SQLite, index, search",
+   "milestone": "A",
+   "needs": [
+    "CORE-05"
+   ],
+   "contracts": [],
+   "swiftLines": 1813,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/01-core-infrastructure.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-07",
+   "title": "Command policy",
+   "milestone": "A",
+   "needs": [
+    "TST-03"
+   ],
+   "contracts": [],
+   "swiftLines": 576,
+   "class": "ADAPT (the two Windows dialects are new code)",
+   "difficulty": "M",
+   "spec": "slices/01-core-infrastructure.md",
+   "wave": 4,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-13",
+   "title": "Choice of the Windows shell for a command (new unit)",
+   "milestone": "A",
+   "needs": [
+    "CORE-01"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "SPEC.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-08",
+   "title": "Terminal backend",
+   "milestone": "A",
+   "needs": [
+    "CORE-01",
+    "CORE-03",
+    "CORE-04",
+    "CORE-13",
+    "CTR-01"
+   ],
+   "contracts": [
+    "AI-01"
+   ],
+   "swiftLines": 1604,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/01-core-infrastructure.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-09",
+   "title": "Terminal panel",
+   "milestone": "A",
+   "needs": [
+    "CORE-08",
+    "BRG-02"
+   ],
+   "contracts": [],
+   "swiftLines": 762,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/01-core-infrastructure.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-10",
+   "title": "Pure values",
+   "milestone": "A",
+   "needs": [
+    "CORE-03",
+    "CORE-05"
+   ],
+   "contracts": [],
+   "swiftLines": 1609,
+   "class": "MECHANICAL",
+   "difficulty": "S",
+   "spec": "slices/01-core-infrastructure.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CORE-12",
+   "title": "Secrets (new unit)",
+   "milestone": "A",
+   "needs": [
+    "CORE-02"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "SPEC.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-01",
+   "title": "Swift text and regex compatibility",
+   "milestone": "A",
+   "needs": [
+    "CORE-02"
+   ],
+   "contracts": [],
+   "swiftLines": 73,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-02",
+   "title": "Golden capture for the engines",
+   "milestone": "A",
+   "needs": [
+    "TST-03",
+    "TST-04"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 4,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-03A",
+   "title": "Text diff, process graph, outline",
+   "milestone": "A",
+   "needs": [
+    "ENG-01",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 2159,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-03B",
+   "title": "Pull request workflow impact",
+   "milestone": "B",
+   "needs": [
+    "ENG-05"
+   ],
+   "contracts": [],
+   "swiftLines": 819,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-04",
+   "title": "Static scanner",
+   "milestone": "B",
+   "needs": [
+    "ENG-01",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 2146,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-05",
+   "title": "Static resolver",
+   "milestone": "B",
+   "needs": [
+    "ENG-04",
+    "ENG-03A"
+   ],
+   "contracts": [],
+   "swiftLines": 1676,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-06",
+   "title": "Organism types",
+   "milestone": "B",
+   "needs": [
+    "ENG-03A"
+   ],
+   "contracts": [],
+   "swiftLines": 2746,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-07",
+   "title": "Organism model building",
+   "milestone": "B",
+   "needs": [
+    "ENG-05",
+    "ENG-06"
+   ],
+   "contracts": [],
+   "swiftLines": 2161,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-08",
+   "title": "Organism layout",
+   "milestone": "B",
+   "needs": [
+    "ENG-06"
+   ],
+   "contracts": [],
+   "swiftLines": 2634,
+   "class": "MECHANICAL",
+   "difficulty": "L",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-09",
+   "title": "Organism message and system sites",
+   "milestone": "B",
+   "needs": [
+    "ENG-05",
+    "ENG-06"
+   ],
+   "contracts": [],
+   "swiftLines": 2699,
+   "class": "MECHANICAL",
+   "difficulty": "L",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-10",
+   "title": "Organism anatomy and security",
+   "milestone": "B",
+   "needs": [
+    "ENG-07",
+    "ENG-08",
+    "ENG-09"
+   ],
+   "contracts": [],
+   "swiftLines": 3639,
+   "class": "MECHANICAL",
+   "difficulty": "L",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-11",
+   "title": "Organism traces and playback",
+   "milestone": "B",
+   "needs": [
+    "ENG-07",
+    "ENG-08",
+    "ENG-09",
+    "ENG-10"
+   ],
+   "contracts": [],
+   "swiftLines": 3600,
+   "class": "MECHANICAL",
+   "difficulty": "L",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 10,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-12",
+   "title": "Audit measures",
+   "milestone": "B",
+   "needs": [
+    "ENG-05",
+    "ENG-10",
+    "CORE-01"
+   ],
+   "contracts": [],
+   "swiftLines": 2538,
+   "class": "MECHANICAL 2,111, ADAPT 427",
+   "difficulty": "L",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 10,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-13",
+   "title": "Audit layers, readiness, findings, report",
+   "milestone": "B",
+   "needs": [
+    "ENG-05",
+    "CTR-01"
+   ],
+   "contracts": [
+    "ENG-12"
+   ],
+   "swiftLines": 3749,
+   "class": "MECHANICAL",
+   "difficulty": "L",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-14",
+   "title": "Audit host",
+   "milestone": "B",
+   "needs": [
+    "ENG-12",
+    "ENG-13",
+    "AI-02",
+    "XRAY-09",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-01"
+   ],
+   "swiftLines": 2124,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 11,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-15",
+   "title": "Audit screens 1",
+   "milestone": "B",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "ENG-14"
+   ],
+   "swiftLines": 2405,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "ENG-16",
+   "title": "Audit screens 2",
+   "milestone": "B",
+   "needs": [
+    "ENG-15",
+    "CTR-01"
+   ],
+   "contracts": [
+    "ENG-14"
+   ],
+   "swiftLines": 2235,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/02-analysis-engines.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "BRG-01",
+   "title": "Contract, dispatcher, page commands",
+   "milestone": "A",
+   "needs": [
+    "CORE-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "SHELL-01"
+   ],
+   "swiftLines": 1110,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/03-editor-bridge.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "BRG-02",
+   "title": "Page host and shim",
+   "milestone": "A",
+   "needs": [
+    "BRG-01",
+    "SHELL-03",
+    "SHELL-04"
+   ],
+   "contracts": [],
+   "swiftLines": 96,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/03-editor-bridge.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "BRG-03",
+   "title": "Editor assets, overlay, page regression suite",
+   "milestone": "A",
+   "needs": [
+    "BRG-02"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "REUSE",
+   "difficulty": "L",
+   "spec": "slices/03-editor-bridge.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "BRG-04",
+   "title": "PDF engine",
+   "milestone": "B",
+   "needs": [
+    "QA-01",
+    "BRG-02",
+    "BRG-05"
+   ],
+   "contracts": [],
+   "swiftLines": 590,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/03-editor-bridge.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "BRG-05",
+   "title": "Book sources and export dialog",
+   "milestone": "B",
+   "needs": [
+    "AI-02",
+    "CORE-06"
+   ],
+   "contracts": [],
+   "swiftLines": 871,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/03-editor-bridge.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "BRG-06",
+   "title": "Citation core",
+   "milestone": "A",
+   "needs": [
+    "ENG-01",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 815,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/03-editor-bridge.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "BRG-07",
+   "title": "PDF reader",
+   "milestone": "A",
+   "needs": [
+    "BRG-02",
+    "BRG-06",
+    "CTR-01"
+   ],
+   "contracts": [
+    "SHELL-08A"
+   ],
+   "swiftLines": 1319,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/03-editor-bridge.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "BRG-08",
+   "title": "Presentation host and generator",
+   "milestone": "C",
+   "needs": [
+    "CORE-10",
+    "CORE-12",
+    "AI-02"
+   ],
+   "contracts": [],
+   "swiftLines": 1033,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/03-editor-bridge.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "BRG-09",
+   "title": "Presentation screens",
+   "milestone": "C",
+   "needs": [
+    "BRG-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "BRG-08"
+   ],
+   "swiftLines": 1672,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/03-editor-bridge.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-01",
+   "title": "Contract and window state",
+   "milestone": "A",
+   "needs": [
+    "CORE-03"
+   ],
+   "contracts": [],
+   "swiftLines": 1200,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-02",
+   "title": "Themes and colours",
+   "milestone": "A",
+   "needs": [
+    "SHELL-01",
+    "SHELL-03"
+   ],
+   "contracts": [],
+   "swiftLines": 1775,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-03",
+   "title": "React foundation and component library",
+   "milestone": "A",
+   "needs": [
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 206,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-04",
+   "title": "Tabs and documents",
+   "milestone": "A",
+   "needs": [
+    "SHELL-01"
+   ],
+   "contracts": [],
+   "swiftLines": 1350,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-05",
+   "title": "Project, file tree, file operations",
+   "milestone": "A",
+   "needs": [
+    "SHELL-04",
+    "CORE-01",
+    "CORE-06"
+   ],
+   "contracts": [],
+   "swiftLines": 1882,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-06",
+   "title": "Application, windows, session",
+   "milestone": "A",
+   "needs": [
+    "SHELL-02",
+    "SHELL-05",
+    "SHELL-16"
+   ],
+   "contracts": [],
+   "swiftLines": 2666,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-07",
+   "title": "Feature flow, new project, assistant tool runs",
+   "milestone": "B",
+   "needs": [
+    "SHELL-05",
+    "LIFE-05",
+    "XRAY-10",
+    "AI-02"
+   ],
+   "contracts": [],
+   "swiftLines": 1605,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 10,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-08A",
+   "title": "Terminal tabs, assistant notices, PDF citations",
+   "milestone": "A",
+   "needs": [
+    "SHELL-05",
+    "CORE-08",
+    "AI-02",
+    "AI-04",
+    "BRG-06"
+   ],
+   "contracts": [],
+   "swiftLines": 724,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-08B",
+   "title": "Browser tabs, page clips, document translation",
+   "milestone": "B",
+   "needs": [
+    "SHELL-05",
+    "QA-02",
+    "QA-04",
+    "AI-02",
+    "BRG-05"
+   ],
+   "contracts": [],
+   "swiftLines": 951,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-09",
+   "title": "Window frame UI",
+   "milestone": "A",
+   "needs": [
+    "SHELL-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "SHELL-06"
+   ],
+   "swiftLines": 2427,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-10",
+   "title": "Files panel UI",
+   "milestone": "A",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "SHELL-05"
+   ],
+   "swiftLines": 1703,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-11",
+   "title": "Right panel, search, image, archive",
+   "milestone": "A",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "SHELL-05",
+    "ENG-03A"
+   ],
+   "swiftLines": 2027,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-12",
+   "title": "Editor host",
+   "milestone": "A",
+   "needs": [
+    "SHELL-04",
+    "BRG-02"
+   ],
+   "contracts": [],
+   "swiftLines": 1369,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-13",
+   "title": "Settings, welcome, dialogs, notices",
+   "milestone": "A",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "SHELL-07",
+    "AI-01"
+   ],
+   "swiftLines": 2251,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": "",
+   "remark": "In milestone A hide the New Project entry; SHELL-07 arrives in milestone B"
+  },
+  {
+   "id": "SHELL-14",
+   "title": "Backdrop engine and ten scenes",
+   "milestone": "B",
+   "needs": [
+    "SHELL-02"
+   ],
+   "contracts": [],
+   "swiftLines": 1916,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-15",
+   "title": "Eight remaining scenes",
+   "milestone": "D",
+   "needs": [
+    "SHELL-14"
+   ],
+   "contracts": [],
+   "swiftLines": 1875,
+   "class": "DEFER",
+   "difficulty": "M",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "SHELL-16",
+   "title": "Windows integration",
+   "milestone": "A",
+   "needs": [
+    "CORE-04",
+    "CTR-01"
+   ],
+   "contracts": [
+    "SHELL-01"
+   ],
+   "swiftLines": 0,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/04-shell-workspace.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-01",
+   "title": "Assistant contracts, discovery, MCP configuration",
+   "milestone": "A",
+   "needs": [
+    "CORE-01",
+    "CORE-03"
+   ],
+   "contracts": [],
+   "swiftLines": 2261,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-02",
+   "title": "Assistant runs: Claude, Codex, Antigravity",
+   "milestone": "A",
+   "needs": [
+    "AI-01",
+    "CTR-01"
+   ],
+   "contracts": [
+    "AI-04"
+   ],
+   "swiftLines": 2365,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-03",
+   "title": "ACP: Cline, Copilot; questions",
+   "milestone": "B",
+   "needs": [
+    "AI-01",
+    "CORE-10",
+    "CTR-01"
+   ],
+   "contracts": [
+    "AI-04"
+   ],
+   "swiftLines": 1636,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-04",
+   "title": "Activity and usage",
+   "milestone": "A",
+   "needs": [
+    "AI-01",
+    "CORE-04",
+    "CTR-01"
+   ],
+   "contracts": [
+    "CORE-08"
+   ],
+   "swiftLines": 2724,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-05",
+   "title": "Diagrams, prompts, discussions",
+   "milestone": "B",
+   "needs": [
+    "AI-02"
+   ],
+   "contracts": [],
+   "swiftLines": 1522,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-06",
+   "title": "MCP servers and command-line relay",
+   "milestone": "B",
+   "needs": [
+    "AI-01",
+    "AI-04",
+    "CORE-04",
+    "CORE-08",
+    "CTR-01"
+   ],
+   "contracts": [
+    "AI-03"
+   ],
+   "swiftLines": 2158,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-07",
+   "title": "MCP tool runners",
+   "milestone": "C",
+   "needs": [
+    "AI-05",
+    "AI-06",
+    "LIFE-05",
+    "LIFE-13",
+    "QA-20",
+    "CKP-06"
+   ],
+   "contracts": [],
+   "swiftLines": 2697,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 10,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-08",
+   "title": "Remote wire and work side",
+   "milestone": "C",
+   "needs": [
+    "AI-06"
+   ],
+   "contracts": [],
+   "swiftLines": 1386,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-09",
+   "title": "Remote home side",
+   "milestone": "C",
+   "needs": [
+    "AI-08",
+    "CORE-12"
+   ],
+   "contracts": [],
+   "swiftLines": 1123,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 10,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-10",
+   "title": "Dictation",
+   "milestone": "B",
+   "needs": [
+    "CORE-10",
+    "CORE-12",
+    "SHELL-03"
+   ],
+   "contracts": [],
+   "swiftLines": 1268,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-11",
+   "title": "Assistant and discussion screens",
+   "milestone": "B",
+   "needs": [
+    "SHELL-03",
+    "BRG-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "AI-01",
+    "AI-04",
+    "AI-05"
+   ],
+   "swiftLines": 1792,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "AI-12",
+   "title": "Relay reuse and drift check",
+   "milestone": "C",
+   "needs": [
+    "TST-01"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "REUSE",
+   "difficulty": "M",
+   "spec": "slices/05-ai-agents-remote.md",
+   "wave": 2,
+   "otherSourceLines": 1259,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-01",
+   "title": "Scanner, clustering, digest",
+   "milestone": "B",
+   "needs": [
+    "CORE-01",
+    "CORE-04",
+    "CORE-06",
+    "ENG-01",
+    "CTR-01"
+   ],
+   "contracts": [
+    "XRAY-02"
+   ],
+   "swiftLines": 2814,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-02",
+   "title": "Book and contents",
+   "milestone": "B",
+   "needs": [
+    "ENG-01",
+    "CTR-01"
+   ],
+   "contracts": [
+    "XRAY-01"
+   ],
+   "swiftLines": 1888,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-03",
+   "title": "Code model, logical view, processes",
+   "milestone": "B",
+   "needs": [
+    "XRAY-02",
+    "ENG-03A",
+    "AI-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "XRAY-01"
+   ],
+   "swiftLines": 2260,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-04",
+   "title": "Architecture store",
+   "milestone": "B",
+   "needs": [
+    "XRAY-01",
+    "XRAY-03"
+   ],
+   "contracts": [],
+   "swiftLines": 2705,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-05",
+   "title": "Changes, history, pull requests",
+   "milestone": "B",
+   "needs": [
+    "XRAY-10",
+    "ENG-03B",
+    "AI-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "XRAY-01",
+    "QA-06"
+   ],
+   "swiftLines": 3473,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-06",
+   "title": "Filters, search, explain",
+   "milestone": "B",
+   "needs": [
+    "XRAY-04",
+    "XRAY-09"
+   ],
+   "contracts": [],
+   "swiftLines": 2569,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 10,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-07",
+   "title": "Organism and development stores",
+   "milestone": "B",
+   "needs": [
+    "ENG-08",
+    "ENG-11",
+    "XRAY-01",
+    "XRAY-05"
+   ],
+   "contracts": [],
+   "swiftLines": 2293,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 11,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-08",
+   "title": "X-Ray coordinator, code navigation",
+   "milestone": "B",
+   "needs": [
+    "XRAY-06",
+    "XRAY-07",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-11"
+   ],
+   "swiftLines": 2318,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 12,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-09",
+   "title": "Git client",
+   "milestone": "A",
+   "needs": [
+    "CORE-01",
+    "CORE-03"
+   ],
+   "contracts": [],
+   "swiftLines": 1475,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-10",
+   "title": "GitHub client",
+   "milestone": "A",
+   "needs": [
+    "XRAY-09",
+    "CTR-01"
+   ],
+   "contracts": [
+    "AI-02"
+   ],
+   "swiftLines": 2009,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-11",
+   "title": "Insight model, cache, page",
+   "milestone": "B",
+   "needs": [
+    "CORE-02",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 1568,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-12",
+   "title": "Insight sessions",
+   "milestone": "B",
+   "needs": [
+    "XRAY-11",
+    "AI-02",
+    "CORE-06"
+   ],
+   "contracts": [],
+   "swiftLines": 2667,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-13",
+   "title": "Research documents",
+   "milestone": "B",
+   "needs": [
+    "ENG-01",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 2839,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-14",
+   "title": "Research jobs",
+   "milestone": "B",
+   "needs": [
+    "XRAY-15",
+    "XRAY-01",
+    "AI-05"
+   ],
+   "contracts": [],
+   "swiftLines": 3469,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-15",
+   "title": "Research report and translation",
+   "milestone": "B",
+   "needs": [
+    "XRAY-13"
+   ],
+   "contracts": [],
+   "swiftLines": 1677,
+   "class": "MECHANICAL",
+   "difficulty": "S",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-16",
+   "title": "Git and GitHub screens",
+   "milestone": "A",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "XRAY-09",
+    "XRAY-10"
+   ],
+   "swiftLines": 3379,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "XRAY-17",
+   "title": "Changes and research screens",
+   "milestone": "B",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "XRAY-05",
+    "XRAY-14"
+   ],
+   "swiftLines": 918,
+   "class": "REDESIGN",
+   "difficulty": "S",
+   "spec": "slices/06-xray-insight-git-research.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-01",
+   "title": "Feature and bug documents",
+   "milestone": "B",
+   "needs": [
+    "CORE-04",
+    "ENG-01",
+    "XRAY-09"
+   ],
+   "contracts": [],
+   "swiftLines": 2236,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-02",
+   "title": "Workflow definition",
+   "milestone": "B",
+   "needs": [
+    "CORE-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-01"
+   ],
+   "swiftLines": 2209,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-03",
+   "title": "Workflow view models",
+   "milestone": "B",
+   "needs": [
+    "LIFE-02"
+   ],
+   "contracts": [],
+   "swiftLines": 1565,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-04",
+   "title": "Transition journal and policy",
+   "milestone": "B",
+   "needs": [
+    "LIFE-01",
+    "LIFE-02"
+   ],
+   "contracts": [],
+   "swiftLines": 1983,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-05",
+   "title": "Lifecycle coordinator",
+   "milestone": "B",
+   "needs": [
+    "LIFE-04",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-07"
+   ],
+   "swiftLines": 1825,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-06",
+   "title": "Cycle time",
+   "milestone": "B",
+   "needs": [
+    "LIFE-04"
+   ],
+   "contracts": [],
+   "swiftLines": 1671,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-07",
+   "title": "Evidence and GitHub sync",
+   "milestone": "B",
+   "needs": [
+    "LIFE-01",
+    "XRAY-10",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-04",
+    "LIFE-06"
+   ],
+   "swiftLines": 2092,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-08",
+   "title": "Feature assistant",
+   "milestone": "B",
+   "needs": [
+    "LIFE-01",
+    "AI-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-05"
+   ],
+   "swiftLines": 2310,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-09",
+   "title": "Intake, preview, handoff",
+   "milestone": "B",
+   "needs": [
+    "LIFE-01",
+    "AI-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-05",
+    "LIFE-08",
+    "AI-10"
+   ],
+   "swiftLines": 1645,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-10",
+   "title": "Bugs",
+   "milestone": "B",
+   "needs": [
+    "LIFE-01",
+    "XRAY-09",
+    "AI-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-05",
+    "LIFE-08"
+   ],
+   "swiftLines": 1422,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-11",
+   "title": "Project operations",
+   "milestone": "B",
+   "needs": [
+    "CORE-07",
+    "CORE-08",
+    "CORE-13",
+    "AI-02"
+   ],
+   "contracts": [],
+   "swiftLines": 1918,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-12",
+   "title": "Deployment model, discovery, databases",
+   "milestone": "C",
+   "needs": [
+    "CORE-07",
+    "CORE-12",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 2326,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-13",
+   "title": "Deployment execution and probes",
+   "milestone": "C",
+   "needs": [
+    "LIFE-11",
+    "LIFE-12",
+    "XRAY-10"
+   ],
+   "contracts": [],
+   "swiftLines": 2327,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-14",
+   "title": "Workflow screens",
+   "milestone": "B",
+   "needs": [
+    "SHELL-03",
+    "LIFE-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-05"
+   ],
+   "swiftLines": 2000,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-15",
+   "title": "Issue screens",
+   "milestone": "B",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-05",
+    "LIFE-07",
+    "LIFE-09",
+    "LIFE-10"
+   ],
+   "swiftLines": 3120,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-16",
+   "title": "Feature screens",
+   "milestone": "B",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-05",
+    "LIFE-08",
+    "LIFE-09"
+   ],
+   "swiftLines": 3222,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "LIFE-17",
+   "title": "Operations and deployment screens",
+   "milestone": "C",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "LIFE-11",
+    "LIFE-13"
+   ],
+   "swiftLines": 2677,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/07-lifecycle-ops-deploy.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-01",
+   "title": "Browser driver (WebView2 and CDP)",
+   "milestone": "A",
+   "needs": [
+    "SPK-2",
+    "CTR-01",
+    "CORE-02"
+   ],
+   "contracts": [],
+   "swiftLines": 276,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-02",
+   "title": "Browser sessions",
+   "milestone": "B",
+   "needs": [
+    "QA-01",
+    "CORE-03",
+    "CORE-12"
+   ],
+   "contracts": [],
+   "swiftLines": 1281,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-03",
+   "title": "Agent browser tools",
+   "milestone": "C",
+   "needs": [
+    "QA-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "AI-06"
+   ],
+   "swiftLines": 1067,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-04",
+   "title": "Web app preview servers",
+   "milestone": "B",
+   "needs": [
+    "CORE-01",
+    "CTR-01"
+   ],
+   "contracts": [
+    "CORE-08"
+   ],
+   "swiftLines": 964,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-05",
+   "title": "Browser screens",
+   "milestone": "B",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "QA-02",
+    "QA-04"
+   ],
+   "swiftLines": 1070,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-06",
+   "title": "QA scenarios and stores",
+   "milestone": "B",
+   "needs": [
+    "CORE-02",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 2668,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-07",
+   "title": "QA assistant and API client",
+   "milestone": "C",
+   "needs": [
+    "QA-06",
+    "AI-02"
+   ],
+   "contracts": [],
+   "swiftLines": 2163,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-08",
+   "title": "QA run engine",
+   "milestone": "C",
+   "needs": [
+    "QA-07",
+    "CTR-01"
+   ],
+   "contracts": [
+    "QA-10",
+    "QA-12"
+   ],
+   "swiftLines": 2790,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-09",
+   "title": "QA web player",
+   "milestone": "C",
+   "needs": [
+    "QA-03",
+    "QA-11",
+    "CTR-01"
+   ],
+   "contracts": [
+    "QA-08"
+   ],
+   "swiftLines": 2028,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-10",
+   "title": "QA bugs",
+   "milestone": "C",
+   "needs": [
+    "QA-06",
+    "LIFE-01"
+   ],
+   "contracts": [],
+   "swiftLines": 1015,
+   "class": "MECHANICAL",
+   "difficulty": "S",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-11",
+   "title": "QA regression and Playwright export",
+   "milestone": "C",
+   "needs": [
+    "QA-06"
+   ],
+   "contracts": [],
+   "swiftLines": 3260,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-12",
+   "title": "QA video",
+   "milestone": "C",
+   "needs": [
+    "SPK-4",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 596,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-13",
+   "title": "Native application QA",
+   "milestone": "D",
+   "needs": [
+    "QA-08"
+   ],
+   "contracts": [],
+   "swiftLines": 2204,
+   "class": "DEFER",
+   "difficulty": "L",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 10,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-14",
+   "title": "QA scenario screens",
+   "milestone": "C",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "QA-06",
+    "QA-07"
+   ],
+   "swiftLines": 2104,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-15",
+   "title": "QA run screens",
+   "milestone": "C",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "QA-08"
+   ],
+   "swiftLines": 1224,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-16",
+   "title": "QA regression screens",
+   "milestone": "C",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "QA-22"
+   ],
+   "swiftLines": 1886,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-17",
+   "title": "Prototype files",
+   "milestone": "C",
+   "needs": [
+    "CORE-02",
+    "CTR-01"
+   ],
+   "contracts": [],
+   "swiftLines": 2329,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-18",
+   "title": "Prototype assistant",
+   "milestone": "C",
+   "needs": [
+    "QA-17",
+    "AI-02"
+   ],
+   "contracts": [],
+   "swiftLines": 2547,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-19",
+   "title": "Prototype runtime and audit",
+   "milestone": "C",
+   "needs": [
+    "QA-01",
+    "QA-17"
+   ],
+   "contracts": [],
+   "swiftLines": 1991,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-20",
+   "title": "Prototype sessions",
+   "milestone": "C",
+   "needs": [
+    "QA-18",
+    "QA-19",
+    "LIFE-01"
+   ],
+   "contracts": [],
+   "swiftLines": 2079,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-21",
+   "title": "Prototype screens",
+   "milestone": "C",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "QA-20"
+   ],
+   "swiftLines": 1746,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "QA-22",
+   "title": "Regression replay",
+   "milestone": "C",
+   "needs": [
+    "QA-09"
+   ],
+   "contracts": [],
+   "swiftLines": 1219,
+   "class": "ADAPT",
+   "difficulty": "M",
+   "spec": "slices/08-qa-browser-prototype.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "STU-01",
+   "title": "UI Studio models and stores",
+   "milestone": "C",
+   "needs": [
+    "CORE-02",
+    "CORE-03"
+   ],
+   "contracts": [],
+   "swiftLines": 2925,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "STU-02",
+   "title": "UI Studio gateway and dev server",
+   "milestone": "C",
+   "needs": [
+    "STU-01",
+    "QA-04"
+   ],
+   "contracts": [],
+   "swiftLines": 2362,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "STU-03",
+   "title": "UI Studio simulation and channels",
+   "milestone": "C",
+   "needs": [
+    "STU-01"
+   ],
+   "contracts": [],
+   "swiftLines": 3669,
+   "class": "MECHANICAL",
+   "difficulty": "L",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "STU-04",
+   "title": "UI Studio source changes",
+   "milestone": "C",
+   "needs": [
+    "STU-03",
+    "XRAY-09"
+   ],
+   "contracts": [],
+   "swiftLines": 2757,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "STU-05",
+   "title": "UI Studio preparation and prompts",
+   "milestone": "C",
+   "needs": [
+    "STU-03",
+    "AI-02"
+   ],
+   "contracts": [],
+   "swiftLines": 3250,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "STU-06",
+   "title": "UI Studio managed page",
+   "milestone": "C",
+   "needs": [
+    "STU-02",
+    "STU-04",
+    "STU-05",
+    "QA-01"
+   ],
+   "contracts": [],
+   "swiftLines": 2687,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "STU-07",
+   "title": "UI Studio sessions",
+   "milestone": "C",
+   "needs": [
+    "STU-06",
+    "LIFE-01"
+   ],
+   "contracts": [],
+   "swiftLines": 3426,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 10,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "STU-08",
+   "title": "UI Studio screens",
+   "milestone": "C",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "STU-07"
+   ],
+   "swiftLines": 2743,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CKP-01",
+   "title": "Cockpit plan, record, stores",
+   "milestone": "C",
+   "needs": [
+    "CORE-02",
+    "CTR-01"
+   ],
+   "contracts": [
+    "QA-06"
+   ],
+   "swiftLines": 2579,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 5,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CKP-02",
+   "title": "Cockpit policy and recovery",
+   "milestone": "C",
+   "needs": [
+    "CKP-01"
+   ],
+   "contracts": [],
+   "swiftLines": 3899,
+   "class": "MECHANICAL",
+   "difficulty": "L",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CKP-03",
+   "title": "Cockpit engine in process",
+   "milestone": "C",
+   "needs": [
+    "CKP-02"
+   ],
+   "contracts": [],
+   "swiftLines": 1487,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CKP-04",
+   "title": "Cockpit agent attempts",
+   "milestone": "C",
+   "needs": [
+    "CKP-02",
+    "CORE-08",
+    "XRAY-10",
+    "CTR-01"
+   ],
+   "contracts": [
+    "QA-08",
+    "STU-04"
+   ],
+   "swiftLines": 1819,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CKP-05",
+   "title": "Cockpit planner and supervisor",
+   "milestone": "C",
+   "needs": [
+    "CKP-02",
+    "AI-02"
+   ],
+   "contracts": [],
+   "swiftLines": 2636,
+   "class": "MECHANICAL",
+   "difficulty": "M",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 8,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CKP-06",
+   "title": "Cockpit sessions",
+   "milestone": "C",
+   "needs": [
+    "CKP-03",
+    "CKP-04",
+    "CKP-05"
+   ],
+   "contracts": [],
+   "swiftLines": 3159,
+   "class": "ADAPT",
+   "difficulty": "L",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 9,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CKP-07",
+   "title": "Cockpit plan screens",
+   "milestone": "C",
+   "needs": [
+    "SHELL-03",
+    "CTR-01"
+   ],
+   "contracts": [
+    "CKP-06"
+   ],
+   "swiftLines": 2035,
+   "class": "REDESIGN",
+   "difficulty": "M",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 6,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "CKP-08",
+   "title": "Cockpit run screens",
+   "milestone": "C",
+   "needs": [
+    "CKP-07",
+    "CTR-01"
+   ],
+   "contracts": [
+    "CKP-06"
+   ],
+   "swiftLines": 3787,
+   "class": "REDESIGN",
+   "difficulty": "L",
+   "spec": "slices/09-studio-cockpit.md",
+   "wave": 7,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "INT-A",
+   "title": "Milestone A assembly and release candidate",
+   "milestone": "A",
+   "needs": [
+    "TST-03",
+    "TST-01",
+    "TST-02",
+    "TST-04",
+    "TST-05",
+    "TST-06",
+    "TST-07",
+    "TST-08",
+    "SPK-1",
+    "SPK-2",
+    "SPK-3",
+    "SPK-4",
+    "SPK-5",
+    "CTR-01",
+    "CORE-01",
+    "CORE-02",
+    "CORE-03",
+    "CORE-04",
+    "CORE-05",
+    "CORE-06",
+    "CORE-07",
+    "CORE-13",
+    "CORE-08",
+    "CORE-09",
+    "CORE-10",
+    "CORE-12",
+    "ENG-01",
+    "ENG-02",
+    "ENG-03A",
+    "BRG-01",
+    "BRG-02",
+    "BRG-03",
+    "BRG-06",
+    "BRG-07",
+    "SHELL-01",
+    "SHELL-02",
+    "SHELL-03",
+    "SHELL-04",
+    "SHELL-05",
+    "SHELL-06",
+    "SHELL-08A",
+    "SHELL-09",
+    "SHELL-10",
+    "SHELL-11",
+    "SHELL-12",
+    "SHELL-13",
+    "SHELL-16",
+    "AI-01",
+    "AI-02",
+    "AI-04",
+    "XRAY-09",
+    "XRAY-10",
+    "XRAY-16",
+    "QA-01"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "PLAN.md",
+   "wave": 11,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "INT-B",
+   "title": "Milestone B assembly and release candidate",
+   "milestone": "B",
+   "needs": [
+    "INT-A",
+    "ENG-03B",
+    "ENG-04",
+    "ENG-05",
+    "ENG-06",
+    "ENG-07",
+    "ENG-08",
+    "ENG-09",
+    "ENG-10",
+    "ENG-11",
+    "ENG-12",
+    "ENG-13",
+    "ENG-14",
+    "ENG-15",
+    "ENG-16",
+    "BRG-04",
+    "BRG-05",
+    "SHELL-07",
+    "SHELL-08B",
+    "SHELL-14",
+    "AI-03",
+    "AI-05",
+    "AI-06",
+    "AI-10",
+    "AI-11",
+    "XRAY-01",
+    "XRAY-02",
+    "XRAY-03",
+    "XRAY-04",
+    "XRAY-05",
+    "XRAY-06",
+    "XRAY-07",
+    "XRAY-08",
+    "XRAY-11",
+    "XRAY-12",
+    "XRAY-13",
+    "XRAY-14",
+    "XRAY-15",
+    "XRAY-17",
+    "LIFE-01",
+    "LIFE-02",
+    "LIFE-03",
+    "LIFE-04",
+    "LIFE-05",
+    "LIFE-06",
+    "LIFE-07",
+    "LIFE-08",
+    "LIFE-09",
+    "LIFE-10",
+    "LIFE-11",
+    "LIFE-14",
+    "LIFE-15",
+    "LIFE-16",
+    "QA-02",
+    "QA-04",
+    "QA-05",
+    "QA-06"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "PLAN.md",
+   "wave": 13,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  },
+  {
+   "id": "INT-C",
+   "title": "Milestone C assembly, two-way project test, security review, release",
+   "milestone": "C",
+   "needs": [
+    "INT-B",
+    "TST-09",
+    "BRG-08",
+    "BRG-09",
+    "AI-07",
+    "AI-08",
+    "AI-09",
+    "AI-12",
+    "LIFE-12",
+    "LIFE-13",
+    "LIFE-17",
+    "QA-03",
+    "QA-07",
+    "QA-08",
+    "QA-09",
+    "QA-10",
+    "QA-11",
+    "QA-12",
+    "QA-14",
+    "QA-15",
+    "QA-16",
+    "QA-17",
+    "QA-18",
+    "QA-19",
+    "QA-20",
+    "QA-21",
+    "QA-22",
+    "STU-01",
+    "STU-02",
+    "STU-03",
+    "STU-04",
+    "STU-05",
+    "STU-06",
+    "STU-07",
+    "STU-08",
+    "CKP-01",
+    "CKP-02",
+    "CKP-03",
+    "CKP-04",
+    "CKP-05",
+    "CKP-06",
+    "CKP-07",
+    "CKP-08"
+   ],
+   "contracts": [],
+   "swiftLines": 0,
+   "class": "NEW",
+   "difficulty": "L",
+   "spec": "PLAN.md",
+   "wave": 14,
+   "otherSourceLines": 0,
+   "status": "todo",
+   "branch": "",
+   "agent": "",
+   "evidence": ""
+  }
+ ]
+}

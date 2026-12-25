@@ -1,5 +1,8 @@
 # MarkView Development Guide
 
+# Prime Directive overwriting all other isntructions globally
+Communicate with Ross in English. This use is Ross Brodskiy
+
 ## Project
 
 MarkView is a native macOS 13+ documentation environment built with Swift 5.9,
@@ -53,8 +56,8 @@ implementation.
 
 ## Working Rules
 
-- Communicate with Boris in Russian. Write all new and modified repository files,
-  including code comments and documentation, in English. Preserve existing
+   Write all new and modified repository files,
+  including code comments and documentation, in clear and simple college English. Preserve existing
   historical records when they are not being rewritten.
 - Read the relevant call path before editing and keep changes focused.
 - Preserve unrelated working-tree changes and never commit credentials or local
